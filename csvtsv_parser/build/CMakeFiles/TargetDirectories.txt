@@ -1,0 +1,6 @@
+/home/zhala/Projects/csvreader/csvtsv_parser/build/CMakeFiles/csvtsv.dir
+/home/zhala/Projects/csvreader/csvtsv_parser/build/CMakeFiles/example_read.dir
+/home/zhala/Projects/csvreader/csvtsv_parser/build/CMakeFiles/test_basic.dir
+/home/zhala/Projects/csvreader/csvtsv_parser/build/CMakeFiles/test.dir
+/home/zhala/Projects/csvreader/csvtsv_parser/build/CMakeFiles/edit_cache.dir
+/home/zhala/Projects/csvreader/csvtsv_parser/build/CMakeFiles/rebuild_cache.dir
